@@ -99,4 +99,5 @@ The additional enter is required to separate the individual instructions. Once y
 `ID`  *The EntranceID for the exit. Should be the next number after the last fire exit. So if there were 2 other fire exits on the map, this should be 3*  
 ` `  
 
-Once there is both a Prefab and a Text Asset with the same name, the asset bundle can be bundled up and placed in the same location as MapImprovements.dll. Please test to see if your Improvements are working. The Bepin.Log can be useful to find any errors, see if your bundle and instructions were loaded, and see if the edits are applied when landing.
+# Bundling
+Once there is both a Prefab and a Text Asset with the same name, the asset bundle can be bundled up and the **MOON**improvements.bundle can placed in the same location as MapImprovements.dll. Custom moons do not need to be in the same area, as the Improvements compare names when landing on a moon. Please test to see if your Improvements are working. The Bepin.Log can be useful to find any errors, see if your bundle and instructions were loaded, and see if the edits are applied when landing.
