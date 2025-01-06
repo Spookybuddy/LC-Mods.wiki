@@ -88,8 +88,14 @@ The additional enter is required to separate the individual instructions. Once y
 `Tag`  
 `Water`    
 ` `  
+- **HasTrees**
+    - Adds the TerrainObstacleTrigger script to all objects matching the name and tag and with colliders marked as trigger. Use when you add in trees or other obstacles you want destroyed when hit with the Cruiser.  
+`Trigger Name`    
+`Tag`    
+`HasTrees`    
+` `    
 - **FireExit**  
-    - Clone a fire exit and set the exit number. This should be applied to the InteractTrigger of the fire exit with the script.
+    - Clone a fire exit and set the exit number. This should be applied to the InteractTrigger of the fire exit with the script.    
 `Object Name`  
 `Tag`  
 `FireExit`   
