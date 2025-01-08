@@ -88,6 +88,13 @@ The additional enter is required to separate the individual instructions. Once y
 `Tag`  
 `Water`    
 ` `  
+- **Reverb**
+    - Add the AudioReverbTrigger script to an object and assigns the Reverb Preset with the given index:  
+`Object Name`  
+`Tag`  
+`Reverb`  
+`i`  *The index of the desired Reverb Preset*  
+` `  
 - **HasTrees**
     - Adds the TerrainObstacleTrigger script to all objects matching the name and tag and with colliders marked as trigger. Use when you add in trees or other obstacles you want destroyed when hit with the Cruiser.  
 `Trigger Name`    
