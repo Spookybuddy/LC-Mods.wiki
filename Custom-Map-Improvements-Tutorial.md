@@ -9,7 +9,7 @@ Create a folder for your Map Improvements. This folder will hold all assets used
 ### Prefabs
 A map can have up to 3 different Improvements. These are Prefabs that will be spawned as a child of the *MapPropsContainer* object. To make sure the Improvements are positioned correctly, clone the *MapPropsContainer* object and move it outside of any parent object. Make sure you change the tag to Untagged afterwards too.
 
-The only requirement for naming is that the 2nd and 3rd Prefabs feature an **_** in the name. The Improvements can be named whatever you'd like, be it the name of the moon or a quick way of describing the Improvements. However, I recommend the names be MOON, MOON_1, MOON_2
+The only requirement for naming is that the Prefabs feature an **_** in the name. The Improvements can be named whatever you'd like, be it the name of the moon or a quick way of describing the Improvements. However, I recommend the names be MOON_A, MOON_B, MOON_C
 
 ### Instructions
 The other requirement is the Improvement instructions. This is a .txt or Text Asset that allows for further edits to the moon beyond simply spawning in a Prefab. This **must** be formatted correctly, and any errors can prevent the improvements from working or even cause crashes. The formatting should be as follows:
@@ -20,7 +20,26 @@ The other requirement is the Improvement instructions. This is a .txt or Text As
 `Additional information for certain EditEnums`  
 ` `  
 
-The additional enter is required to separate the individual instructions. Once you have listed out all of the instructions, or if you have no instructions, write out the description featured in the config for the object, placing a **#** in front to tell the program to stop.
+The additional enter is required to separate the individual instructions.  
+
+While the Config will default to Enabled, you can set the default setting for the Config by using an **@** in front of the one of the following:  
+- Enabled
+- Always
+- Disabled
+- Never
+- Combine A
+- Combine B
+- Combine C
+- Combine All
+- Random A
+- Random B
+- Random C
+- Random Any
+- Random All  
+Example:  
+` @RandomAny `
+
+Once you have listed out all of the instructions, or if you have no instructions, write out the description featured in the config for the object, placing a **#** in front to tell the program to stop.
 
 ` #Here's what the description would look like. This is useful for describing the Improvements beyond the name of the object. `
 
