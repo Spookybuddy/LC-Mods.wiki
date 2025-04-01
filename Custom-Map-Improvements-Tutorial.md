@@ -83,7 +83,7 @@ Once you have listed out all of the instructions, or if you have no instructions
 `Scale`   
 `x, y, z`  *The scale the object will be set to, relative to its parent*  
 ` `  
-- **AllTransforms**  
+- **All Transforms**  
     - Combines Move, Rotate, and Scale to apply to the object. Scale is optional. Static objects cannot be transformed  
 `Object Name`  
 `Tag `  
@@ -113,13 +113,27 @@ Once you have listed out all of the instructions, or if you have no instructions
 `Tag`  
 `Reverb`  
 `i`  *The index of the desired Reverb Preset*  
+`True` *Mark as interior lighting, used for LethalElements. OPTIONAL*  
 ` `  
-- **HasTrees**
+- **Has Trees**
     - Adds the TerrainObstacleTrigger script to all objects matching the name and tag and with colliders marked as trigger. Use when you add in trees or other obstacles you want destroyed when hit with the Cruiser.  
 `Trigger Name`    
 `Tag`    
 `HasTrees`    
 ` `    
+- **Hazards**  
+    - Point where hazards (Landmines, Turrets, Spiketraps, etc) could potentially spawn.  
+`Object Name`  
+`Tag`  
+`Hazards`  
+`Radius` *The radius in which the hazard could spawn*   
+` `  
+- **Kill Trigger**  
+    - Area that kills players upon entry. Requires Collider with isTrigger set to true.  
+`Object Name`  
+`Tag`  
+`KillTrigger`  
+` `  
 - **FireExit**  
     - Clone a fire exit and set the exit number. This should be applied to the InteractTrigger of the fire exit with the script.    
 `Object Name`  
